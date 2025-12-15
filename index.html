@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфоліо — Прокопченко Владислав (КІ-4)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного змісту</a>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="brand" href="index.html" aria-label="На головну">
+        <span class="brand__logo">VP</span>
+        <span class="brand__text">Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="navMenu">
+          Меню
+        </button>
+
+        <ul class="nav__list" id="navMenu" data-nav-menu>
+          <li><a class="nav__link is-active" href="index.html">Головна</a></li>
+          <li><a class="nav__link" href="about.html">Про себе</a></li>
+          <li><a class="nav__link" href="projects.html">Проєкти</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Перемкнути тему">
+        <span data-theme-icon>🌙</span>
+        <span class="theme-btn__text" data-theme-label>Темна тема</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="badge">Лабораторна робота №1 • HTML/CSS/JS</p>
+          <h1 class="hero__title">
+            Персональний веб-сайт-портфоліо
+          </h1>
+
+          <p class="hero__subtitle">
+            Студент: <strong>Прокопченко Владислав</strong> • Група: <strong>КІ-4</strong><br>
+            Заклад освіти: <strong>Відкритий міжнародний університет розвитку людини «Україна»</strong>
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn" href="projects.html">Переглянути проєкти</a>
+            <a class="btn btn--ghost" href="contacts.html">Зв’язатися</a>
+          </div>
+
+          <ul class="stats" aria-label="Короткі показники">
+            <li class="stats__item">
+              <span class="stats__num">4+</span>
+              <span class="stats__label">проєкти</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num">HTML</span>
+              <span class="stats__label">структура</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num">CSS</span>
+              <span class="stats__label">адаптивність</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num">JS</span>
+              <span class="stats__label">інтерактив</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__card">
+          <img class="avatar" src="img/avatar.jpg" alt="Аватар студента (зображення у папці img)" />
+          <div class="hero__cardBody">
+            <h2 class="cardTitle">Коротке привітання</h2>
+            <p class="cardText">
+              Вітаю! Це статичний сайт-портфоліо з адаптивним дизайном, перемикачем теми (LocalStorage)
+              та валідацією форми на стороні клієнта.
+            </p>
+            <a class="link" href="about.html">Детальніше про мене →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Швидкий огляд</h2>
+          <p class="section__desc">Тут зібрані ключові розділи сайту.</p>
+        </div>
+
+        <div class="grid3">
+          <article class="card">
+            <h3 class="cardTitle">Про себе</h3>
+            <p class="cardText">Освіта, навички (таблиця), інтереси та факти.</p>
+            <a class="link" href="about.html">Перейти →</a>
+          </article>
+
+          <article class="card">
+            <h3 class="cardTitle">Проєкти</h3>
+            <p class="cardText">Список 3–5 робіт з описом, технологіями та посиланнями.</p>
+            <a class="link" href="projects.html">Перейти →</a>
+          </article>
+
+          <article class="card">
+            <h3 class="cardTitle">Контакти</h3>
+            <p class="cardText">Форма з валідацією + карта (iframe) + соцмережі.</p>
+            <a class="link" href="contacts.html">Перейти →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <p>© <span data-year></span> Прокопченко Владислав, КІ-4</p>
+      <p class="muted">HTML5 • CSS3 • JavaScript</p>
+    </div>
+  </footer>
+</body>
+</html>

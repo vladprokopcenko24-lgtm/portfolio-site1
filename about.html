@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Про себе — Прокопченко Владислав</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного змісту</a>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="brand" href="index.html" aria-label="На головну">
+        <span class="brand__logo">VP</span>
+        <span class="brand__text">Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="navMenu">
+          Меню
+        </button>
+
+        <ul class="nav__list" id="navMenu" data-nav-menu>
+          <li><a class="nav__link" href="index.html">Головна</a></li>
+          <li><a class="nav__link is-active" href="about.html">Про себе</a></li>
+          <li><a class="nav__link" href="projects.html">Проєкти</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Перемкнути тему">
+        <span data-theme-icon>🌙</span>
+        <span class="theme-btn__text" data-theme-label>Темна тема</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="pageTitle">
+      <div class="container">
+        <h1>Про себе</h1>
+        <p class="muted">
+          Сторінка містить біографічні відомості, освіту, навички та додаткові факти.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid2">
+        <article class="card">
+          <h2 class="cardTitle">Коротка біографія</h2>
+          <p class="cardText">
+            Я, <strong>Прокопченко Владислав</strong>, студент групи <strong>КІ-4</strong>
+            <strong>Відкритого міжнародного університету розвитку людини «Україна»</strong>.
+            Мета навчання — опанування сучасних веб-технологій та практичних навичок створення
+            адаптивних інтерфейсів.
+          </p>
+          <p class="cardText">
+            Даний сайт-портфоліо розроблено в межах лабораторної роботи з HTML.
+            У проєкті реалізовано навігацію між сторінками, адаптивний дизайн, перемикач теми та
+            клієнтську валідацію контактної форми.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2 class="cardTitle">Освіта</h2>
+          <ul class="list">
+            <li><strong>Заклад:</strong> Відкритий міжнародний університет розвитку людини «Україна»</li>
+            <li><strong>Група:</strong> КІ-4</li>
+            <li><strong>Напрям:</strong> Комп’ютерні / інформаційні технології (навчальний профіль)</li>
+            <li><strong>Ключові дисципліни:</strong> HTML/CSS/JS, бази даних, комп’ютерні мережі</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Навички (таблиця)</h2>
+          <p class="section__desc">Приклад оформлення навичок у вигляді HTML-таблиці.</p>
+        </div>
+
+        <div class="tableWrap" role="region" aria-label="Таблиця навичок" tabindex="0">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Категорія</th>
+                <th>Навички</th>
+                <th>Рівень</th>
+                <th>Коментар</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Frontend</td>
+                <td>HTML5, семантика, доступність</td>
+                <td>Середній</td>
+                <td>Структура сторінок, форми, навігація</td>
+              </tr>
+              <tr>
+                <td>Стилізація</td>
+                <td>CSS3, Flexbox, Grid, адаптивність</td>
+                <td>Середній</td>
+                <td>Мобільна верстка, компонування блоків</td>
+              </tr>
+              <tr>
+                <td>JavaScript</td>
+                <td>DOM, події, LocalStorage</td>
+                <td>Базовий+</td>
+                <td>Перемикач теми, валідація форми</td>
+              </tr>
+              <tr>
+                <td>Інструменти</td>
+                <td>Git/GitHub, DevTools</td>
+                <td>Базовий</td>
+                <td>Перевірка верстки, публікація</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid2">
+        <article class="card">
+          <h2 class="cardTitle">Хобі та інтереси</h2>
+          <ul class="list">
+            <li>Веб-розробка та UI-дизайн</li>
+            <li>Комп’ютерні мережі та мережеві технології</li>
+            <li>Навчальні проєкти та практичні завдання</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2 class="cardTitle">Цікаві факти</h2>
+          <ul class="list">
+            <li>На сайті є перемикач теми зі збереженням у LocalStorage.</li>
+            <li>Контактна форма має клієнтську валідацію (без серверної частини).</li>
+            <li>Дизайн побудований на Flexbox/Grid та адаптований для мобільних пристроїв.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <p>© <span data-year></span> Прокопченко Владислав, КІ-4</p>
+      <p class="muted">Розділ “Про себе”</p>
+    </div>
+  </footer>
+</body>
+</html>

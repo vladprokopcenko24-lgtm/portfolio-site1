@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Проєкти — Портфоліо</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного змісту</a>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="brand" href="index.html" aria-label="На головну">
+        <span class="brand__logo">VP</span>
+        <span class="brand__text">Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="navMenu">
+          Меню
+        </button>
+
+        <ul class="nav__list" id="navMenu" data-nav-menu>
+          <li><a class="nav__link" href="index.html">Головна</a></li>
+          <li><a class="nav__link" href="about.html">Про себе</a></li>
+          <li><a class="nav__link is-active" href="projects.html">Проєкти</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Перемкнути тему">
+        <span data-theme-icon>🌙</span>
+        <span class="theme-btn__text" data-theme-label>Темна тема</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="pageTitle">
+      <div class="container">
+        <h1>Проєкти</h1>
+        <p class="muted">
+          Приклад розділу портфоліо: 4 навчальні проєкти з описом, технологіями та посиланнями.
+        </p>
+
+        <div class="toolbar">
+          <label class="search" aria-label="Пошук проєктів">
+            <span>Пошук:</span>
+            <input type="search" placeholder="Напр., HTML або форма..." data-project-search />
+          </label>
+
+          <label class="select" aria-label="Фільтр за технологією">
+            <span>Фільтр:</span>
+            <select data-project-filter>
+              <option value="all">Усі</option>
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="js">JavaScript</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="projects" data-projects>
+          <article class="project" data-tags="html css">
+            <img class="project__img" src="img/project1.jpg" alt="Скріншот проєкту 1 (зображення у папці img)" />
+            <div class="project__body">
+              <h2 class="project__title">Landing Page для навчального курсу</h2>
+              <p class="project__desc">
+                Односторінковий лендінг з семантичною розміткою, секціями, CTA-кнопками та адаптивною версткою.
+              </p>
+              <ul class="chips" aria-label="Технології">
+                <li class="chip">HTML5</li>
+                <li class="chip">CSS Grid</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="#" target="_blank" rel="noopener">Демо (за потреби)</a>
+                <a class="link" href="#" target="_blank" rel="noopener">Код (за потреби)</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="html css js">
+            <img class="project__img" src="img/project2.jpg" alt="Скріншот проєкту 2 (зображення у папці img)" />
+            <div class="project__body">
+              <h2 class="project__title">Контактна форма з валідацією</h2>
+              <p class="project__desc">
+                Форма з перевіркою імені, email та повідомлення. Вивід підказок і повідомлень про помилки.
+              </p>
+              <ul class="chips" aria-label="Технології">
+                <li class="chip">HTML5</li>
+                <li class="chip">CSS</li>
+                <li class="chip">JavaScript</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="contacts.html">Переглянути на сайті →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="css js">
+            <img class="project__img" src="img/project3.jpg" alt="Скріншот проєкту 3 (зображення у папці img)" />
+            <div class="project__body">
+              <h2 class="project__title">Перемикач теми (Dark/Light)</h2>
+              <p class="project__desc">
+                Реалізація світлої/темної теми збереженої у LocalStorage. Автовизначення теми при першому запуску.
+              </p>
+              <ul class="chips" aria-label="Технології">
+                <li class="chip">CSS Variables</li>
+                <li class="chip">LocalStorage</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="index.html">Перевірити на головній →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="html css">
+            <img class="project__img" src="img/project4.jpg" alt="Скріншот проєкту 4 (зображення у папці img)" />
+            <div class="project__body">
+              <h2 class="project__title">Картки портфоліо (адаптивна сітка)</h2>
+              <p class="project__desc">
+                Сітка карток з ефектами наведення, рівними відступами та адаптивним переходом між колонками.
+              </p>
+              <ul class="chips" aria-label="Технології">
+                <li class="chip">Flexbox</li>
+                <li class="chip">Responsive</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="#">Опис (за потреби)</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="muted hint" data-projects-empty hidden>
+          Немає проєктів за заданими умовами фільтра/пошуку.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <p>© <span data-year></span> Прокопченко Владислав, КІ-4</p>
+      <p class="muted">Розділ “Проєкти”</p>
+    </div>
+  </footer>
+</body>
+</html>

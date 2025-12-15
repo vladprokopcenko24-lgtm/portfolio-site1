@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти — Портфоліо</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного змісту</a>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="brand" href="index.html" aria-label="На головну">
+        <span class="brand__logo">VP</span>
+        <span class="brand__text">Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="navMenu">
+          Меню
+        </button>
+
+        <ul class="nav__list" id="navMenu" data-nav-menu>
+          <li><a class="nav__link" href="index.html">Головна</a></li>
+          <li><a class="nav__link" href="about.html">Про себе</a></li>
+          <li><a class="nav__link" href="projects.html">Проєкти</a></li>
+          <li><a class="nav__link is-active" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="Перемкнути тему">
+        <span data-theme-icon>🌙</span>
+        <span class="theme-btn__text" data-theme-label>Темна тема</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="pageTitle">
+      <div class="container">
+        <h1>Контакти</h1>
+        <p class="muted">
+          Форма з клієнтською валідацією, карта (iframe) та посилання на соціальні мережі.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid2">
+        <article class="card">
+          <h2 class="cardTitle">Написати повідомлення</h2>
+
+          <form class="form" novalidate data-contact-form>
+            <div class="field">
+              <label for="name">Ім’я</label>
+              <input id="name" name="name" type="text" placeholder="Введіть ім’я" autocomplete="name" required />
+              <small class="error" data-error-for="name"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required />
+              <small class="error" data-error-for="email"></small>
+            </div>
+
+            <div class="field">
+              <label for="message">Повідомлення</label>
+              <textarea id="message" name="message" rows="5" placeholder="Введіть текст повідомлення" required></textarea>
+              <small class="error" data-error-for="message"></small>
+            </div>
+
+            <button class="btn" type="submit">Надіслати</button>
+            <p class="muted formNote" data-form-status aria-live="polite"></p>
+          </form>
+        </article>
+
+        <article class="card">
+          <h2 class="cardTitle">Контактна інформація</h2>
+
+          <ul class="list">
+            <li><strong>Студент:</strong> Прокопченко Владислав</li>
+            <li><strong>Група:</strong> КІ-4</li>
+            <li><strong>Університет:</strong> Відкритий міжнародний університет розвитку людини «Україна»</li>
+          </ul>
+
+          <h3 class="cardTitle" style="margin-top: 16px;">Соцмережі</h3>
+          <div class="social">
+            <a class="social__link" href="#" target="_blank" rel="noopener">GitHub</a>
+            <a class="social__link" href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="social__link" href="#" target="_blank" rel="noopener">Telegram</a>
+          </div>
+
+          <h3 class="cardTitle" style="margin-top: 16px;">Карта</h3>
+          <div class="map" aria-label="Карта (iframe)">
+            <iframe
+              title="Google Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Kyiv&output=embed">
+            </iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <p>© <span data-year></span> Прокопченко Владислав, КІ-4</p>
+      <p class="muted">Розділ “Контакти”</p>
+    </div>
+  </footer>
+</body>
+</html>
